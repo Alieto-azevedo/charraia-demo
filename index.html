@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    
+	<meta name="theme-color" content="#60a5fa">
+    <meta
+    name="color-scheme"
+    content="only light"/>
+
+	<link rel="manifest" href="manifest.json">
+
+	<link rel="apple-touch-icon" href="icons/icon-192.png">
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+    <title>Chárraiá do Pedrinho</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+</head>
+<audio
+    id="bgMusic"
+    loop
+>
+    <source
+        src="./assets/music/musica.mp3"
+        type="audio/mpeg"
+    >
+</audio>
+<button id="musicToggle" class="music-button">
+    🔊 Música
+</button>
+<body>
+
+    <!-- Tela inicial / envelope -->
+
+    <section class="opening-screen" id="openingScreen">
+
+        <div class="envelope">
+
+            <div class="envelope-top"></div>
+
+            <div class="seal" id="openButton">
+                Abrir
+            </div>
+
+            <div class="envelope-body">
+
+                <div class="mini-title">
+                    Chárraiá do Pedrinho
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Conteúdo do convite -->
+
+    <main class="invitation hidden" id="invitation">
+	<div class="mobile-frame">
+    <div class="side-decoration left"></div>
+    <div class="side-decoration right"></div>
+    <div class="top-decoration-bar"></div>
+    <div class="bottom-decoration-bar"></div>
+    <img
+    src="./assets/decor/fogos.png"
+    class="fireworks fireworks-left"
+    />
+    <img
+    src="./assets/decor/fogos.png"
+    class="fireworks fireworks-right"
+    />
+	
+
+        
+
+    <section class="hero">
+	<img
+    src="./assets/decor/bandeirinhas.png"
+    class="flags-image"
+/>
+    
+
+    <img
+    src="./assets/decor/titulo.png"
+    class="title-image"/>
+
+   <div class="title-wrapper">
+
+    <img
+        src="./assets/decor/balao.png"
+        class="title-balloon balloon-left"
+    />
+
+    <h1>
+        Pedrinho
+    </h1>
+
+    <img
+        src="./assets/decor/balao.png"
+        class="title-balloon balloon-right"
+    />
+
+    </div>
+
+    <p class="party-message">
+
+        Êta que o Pedrinho tá chegando!<br>
+
+        Ocê num vai perder essa festança, né?<br>
+
+        Vai ser bão demais da conta sô!
+
+        <img
+            src="./assets/decor/coracao azul.png"
+            class="inline-heart"
+        />
+
+    </p>
+    
+
+                <section class="event-date">
+
+            <img
+                src="./assets/decor/milho.png"
+                class="date-decor decor-corn"
+            >
+
+            <img
+                src="./assets/decor/fogueira.png"
+                class="date-decor decor-fire"
+            >
+
+            <span>Sábado</span>
+
+            <div class="date-number">
+                13
+            </div>
+
+            <span>de Junho às 16:00</span>
+
+            </section>
+		
+            <section class="action-buttons">
+
+    <a href="https://wa.me/5500000000000?text=Olá!%20Quero%20confirmar%20minha%20presença%20no%20Chárraiá!" class="action-icon-button" target="_blank">
+
+        <img
+            src="./assets/decor/presenca.png"
+            class="action-icon-image"
+        >
+
+        <span>Confirmar presença</span>
+
+    </a>
+
+    <a
+        href="https://maps.google.com/?q=Local+da+festa"
+        target="_blank"
+        class="action-icon-button"
+    >
+
+        <img
+            src="./assets/decor/localizacao.png"
+            class="action-icon-image"
+        >
+
+        <span>Como chegar</span>
+
+    </a>
+
+    <button class="action-icon-button">
+
+    <img
+        src="./assets/decor/fralda.png"
+        class="action-icon-image"
+    >
+
+    <span>Fralda Tamanho M + Mimo</span>
+
+    </button>
+
+    </section>
+
+       
+
+            <section class="thanks-section">
+
+            <h2>Agradecemos sua presença <img
+                
+
+                <img src="./assets/decor/chupeta.png" class="corner-decor left-corner">
+
+                <img src="./assets/decor/blocos.png" class="corner-decor right-corner">
+            <p>
+            </p>
+
+        </section>
+       
+
+</div>
+	</div>
+    <button id="closeInvitation" class="close-button">
+    Fechar convite
+    </button>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
